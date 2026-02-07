@@ -1,0 +1,367 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Overlap,Trebuchet MS,24,&H00E0F5F8,&H000000FF,&H003A3A3A,&H822F2F30,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Top,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.36,0:00:11.24,Default,Text,0000,0000,0000,,{\fad(0,300)\fnTimes New Roman\fscy180\bord0\shad0\b1\blur0.3\c&H000103&\t(\fscx103\fscy183)\move(320,90,320,87)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:01:29.99,0:01:32.74,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}15th March (Saturday)
+Dialogue: 0,0:01:31.99,0:01:35.78,Top,Yu,0000,0000,0000,,In all honesty, I have no idea what's going on.
+Dialogue: 0,0:01:32.91,0:01:39.87,Default,Text,0000,0000,0000,,{\fad(500,500)\bord0.7\blur0.4\shad0\fs12\pos(320,315)\3c&H111510&}This anime is a work of fiction and has no relation to any actual person or organization. The medical\Nprocedures and equipment used in the show may vary from what is used to treat individual symptoms.
+Dialogue: 0,0:01:35.78,0:01:38.07,Top,Yu,0000,0000,0000,,How can a person drown in a locked room?
+Dialogue: 0,0:01:38.37,0:01:42.02,Top,Takao,0000,0000,0000,,Right now, gathering information\Nis our top priority.
+Dialogue: 0,0:01:42.02,0:01:42.82,Default,Yu,0000,0000,0000,,Oh.
+Dialogue: 0,0:01:42.82,0:01:43.82,Default,Takao,0000,0000,0000,,Hm?
+Dialogue: 0,0:01:44.55,0:01:49.35,Default,Sakurai,0000,0000,0000,,Why, if it isn't Dr. Ameku and Dr. Takanashi.
+Dialogue: 0,0:01:49.35,0:01:51.51,Default,Sakurai,0000,0000,0000,,Seems we're crossing paths a lot lately.
+Dialogue: 0,0:01:51.87,0:01:55.39,Default,Yu,0000,0000,0000,,Sakurai-san and Naruse-san.\N What brings you here?
+Dialogue: 0,0:01:55.95,0:01:57.84,Default,Naruse,0000,0000,0000,,I'd like to ask you the same.
+Dialogue: 0,0:01:57.84,0:02:02.47,Default,Takao,0000,0000,0000,,I bet you're here investigating \Nthe Kuwata Daiki case.
+Dialogue: 0,0:02:02.47,0:02:05.15,Default,Sakurai,0000,0000,0000,,Kuwata Daiki? Who's that?
+Dialogue: 0,0:02:05.15,0:02:08.65,Default,Takao,0000,0000,0000,,Come on now. Let's not make this complicated.
+Dialogue: 0,0:02:08.65,0:02:13.20,Default,Takao,0000,0000,0000,,We're investigating the same case. \NWhy don't we swap info?
+Dialogue: 0,0:02:13.20,0:02:17.43,Default,Sakurai,0000,0000,0000,,If you have something interesting \Nto say about it, Dr. Ameku,
+Dialogue: 0,0:02:17.43,0:02:21.16,Default,Sakurai,0000,0000,0000,,I might let some things slip \Nwhile talking to myself, too.
+Dialogue: 0,0:02:23.35,0:02:24.81,Default,Takao,0000,0000,0000,,Fair enough.
+Dialogue: 0,0:02:28.38,0:02:31.13,Default,Naruse,0000,0000,0000,,This again, Sakurai-san?
+Dialogue: 0,0:02:31.62,0:02:33.64,Default,Naruse,0000,0000,0000,,I'm going back to the station.
+Dialogue: 0,0:02:37.02,0:02:40.91,Default,Takao,0000,0000,0000,,The police think Kuwata Seiji \Ndrowned his older brother somewhere else,
+Dialogue: 0,0:02:40.91,0:02:44.62,Default,Takao,0000,0000,0000,,then dragged his body \Nto the study afterwards, right?
+Dialogue: 0,0:02:44.62,0:02:45.52,Default,Sakurai,0000,0000,0000,,Yes.
+Dialogue: 0,0:02:45.52,0:02:51.01,Default,Sakurai,0000,0000,0000,,Kuwata Seiji was the only person with \Na key to lock the room from the outside.
+Dialogue: 0,0:02:51.01,0:02:54.57,Default,Takao,0000,0000,0000,,Nope. Kuwata Ryuichiro has a key, too.
+Dialogue: 0,0:02:54.57,0:02:56.28,Default,Sakurai,0000,0000,0000,,Ah, but you see...
+Dialogue: 0,0:02:57.04,0:03:00.95,Default,Sakurai,0000,0000,0000,,Kuwata Ryuichiro has a fairly solid alibi.
+Dialogue: 0,0:03:00.95,0:03:02.23,Default,Takao,0000,0000,0000,,Alibi?
+Dialogue: 0,0:03:02.23,0:03:03.79,Default,Sakurai,0000,0000,0000,,Yes, that's right.
+Dialogue: 0,0:03:04.81,0:03:09.17,Default,Sakurai,0000,0000,0000,,Several people were with Kuwata Ryuichiro\Nfrom Kuwata Daiki's ejection from the party
+Dialogue: 0,0:03:09.17,0:03:13.13,Default,Sakurai,0000,0000,0000,,right up until the discovery \Nof his body in the study.
+Dialogue: 0,0:03:13.13,0:03:15.82,Default,Sakurai,0000,0000,0000,,No one's reported him \Ndoing anything suspicious.
+Dialogue: 0,0:03:16.20,0:03:18.44,Default,Yu,0000,0000,0000,,So there were witnesses, huh?
+Dialogue: 0,0:03:18.44,0:03:22.39,Default,Sakurai,0000,0000,0000,,On top of that, a young servant \Ntook a video on her smartphone
+Dialogue: 0,0:03:22.81,0:03:26.89,Default,Sakurai,0000,0000,0000,,when they entered the study\N where the crime was committed.
+Dialogue: 0,0:03:26.89,0:03:31.77,Default,Yu,0000,0000,0000,,Huh? There's footage of \NKuwata Seiji being discovered?
+Dialogue: 0,0:03:31.77,0:03:33.78,Default,Sakurai,0000,0000,0000,,Yes, that's right.
+Dialogue: 0,0:03:33.78,0:03:38.84,Default,Sakurai,0000,0000,0000,,That video is what made us believe \Nthis was likely a murder case,
+Dialogue: 0,0:03:38.84,0:03:41.28,Default,Sakurai,0000,0000,0000,,triggering an investigation at HQ.
+Dialogue: 0,0:03:41.94,0:03:46.51,Default,Sakurai,0000,0000,0000,,He spurted up a large amount of water \Nwhen the chest compressions started.
+Dialogue: 0,0:03:46.91,0:03:51.63,Default,Sakurai,0000,0000,0000,,After viewing that video, no one would \Nbelieve he died from illness or suicide.
+Dialogue: 0,0:03:52.68,0:03:56.21,Default,Takao,0000,0000,0000,,So no one was in the room\N with him at the time?
+Dialogue: 0,0:03:56.21,0:04:01.46,Default,Sakurai,0000,0000,0000,,Right. The video showed the whole interior\N and no one else was in there.
+Dialogue: 0,0:04:02.40,0:04:06.88,Default,Sakurai,0000,0000,0000,,The video also confirmed \Nthat all the windows were locked.
+Dialogue: 0,0:04:09.88,0:04:11.65,Default,Waitress,0000,0000,0000,,Thank you for waiting.
+Dialogue: 0,0:04:11.65,0:04:14.62,Default,Waitress,0000,0000,0000,,Who ordered the seasonal special,\N the starry sky curry?
+Dialogue: 0,0:04:14.62,0:04:15.72,Default,Takao,0000,0000,0000,,That's me!
+Dialogue: 0,0:04:15.72,0:04:17.32,Default,Yu,0000,0000,0000,,I ordered the doria.
+Dialogue: 0,0:04:24.35,0:04:25.79,Default,Takao,0000,0000,0000,,Delicious.
+Dialogue: 0,0:04:26.35,0:04:29.42,Default,Sakurai,0000,0000,0000,,Considering all the evidence,
+Dialogue: 0,0:04:29.42,0:04:33.51,Default,Sakurai,0000,0000,0000,,everyone believes the culprit \Nhas to be Kuwata Seiji.
+Dialogue: 0,0:04:33.51,0:04:35.97,Default,Sakurai,0000,0000,0000,,After all, it's obvious he's lying.
+Dialogue: 0,0:04:35.97,0:04:37.00,Default,Yu,0000,0000,0000,,Lying?
+Dialogue: 0,0:04:37.00,0:04:38.51,Default,Sakurai,0000,0000,0000,,Yes, that's right.
+Dialogue: 0,0:04:38.51,0:04:42.76,Default,Sakurai,0000,0000,0000,,When we asked him for an alibi, \Nhe averted his eyes
+Dialogue: 0,0:04:43.18,0:04:48.44,Default,Sakurai,0000,0000,0000,,and trembled as he kept repeating\Nthat he'd parked up the street in his car.
+Dialogue: 0,0:04:49.24,0:04:53.71,Default,Sakurai,0000,0000,0000,,Anyone could see he was \Nobviously hiding something.
+Dialogue: 0,0:04:54.47,0:04:59.45,Default,Sakurai,0000,0000,0000,,Even so, I don't think \NKuwata Seiji is the culprit.
+Dialogue: 0,0:04:59.90,0:05:01.92,Default,Yu,0000,0000,0000,,Why do you say that?
+Dialogue: 0,0:05:01.92,0:05:04.65,Default,Sakurai,0000,0000,0000,,Let's just call it detective's intuition.
+Dialogue: 0,0:05:04.65,0:05:06.33,Default,Yu,0000,0000,0000,,Intuition?
+Dialogue: 0,0:05:06.33,0:05:11.54,Default,Sakurai,0000,0000,0000,,Work as a detective for over 20 years, \Nand you get a feeling for this kind of thing.
+Dialogue: 0,0:05:12.61,0:05:18.09,Default,Sakurai,0000,0000,0000,,You can just tell if the person \Nin front of you has killed or not.
+Dialogue: 0,0:05:21.30,0:05:23.11,Default,Yu,0000,0000,0000,,Hey, what are you doing?
+Dialogue: 0,0:05:23.11,0:05:25.43,Default,Takao,0000,0000,0000,,Carrots are good for you. Eat up.
+Dialogue: 0,0:05:25.43,0:05:29.69,Default,Yu,0000,0000,0000,,Then, eat 'em yourself. And how can it\N be called a "starry sky" curry now?
+Dialogue: 0,0:05:29.69,0:05:34.16,Default,Takao,0000,0000,0000,,So, anyway, what do {\i1}you{\i0} think\N happened in that study?
+Dialogue: 0,0:05:34.61,0:05:41.19,Default,Sakurai,0000,0000,0000,,I believe Kuwata Daiki snuck into \Nthe room and locked the door himself.
+Dialogue: 0,0:05:41.63,0:05:45.31,Default,Sakurai,0000,0000,0000,,He probably planned to steal \Na bankbook or a land deed.
+Dialogue: 0,0:05:45.96,0:05:47.87,Default,Takao,0000,0000,0000,,Then? What happened after that?
+Dialogue: 0,0:05:47.87,0:05:50.93,Default,Sakurai,0000,0000,0000,,I have no idea.
+Dialogue: 0,0:05:50.93,0:05:56.12,Default,Sakurai,0000,0000,0000,,That's why I'm hoping to borrow \Nsome of your wisdom, Dr. Ameku.
+Dialogue: 0,0:05:58.67,0:06:00.46,Default,Takao,0000,0000,0000,,Other than Kuwata Seiji,
+Dialogue: 0,0:06:00.46,0:06:05.54,Default,Takao,0000,0000,0000,,do the police have a list of people with \Npossible motives for killing Kuwata Daiki?
+Dialogue: 0,0:06:05.54,0:06:08.24,Default,Sakurai,0000,0000,0000,,No, we haven't made much progress there.
+Dialogue: 0,0:06:08.89,0:06:13.89,Default,Sakurai,0000,0000,0000,,But I think there's probably a lot of people \Nwho held a grudge against Kuwata Daiki.
+Dialogue: 0,0:06:13.89,0:06:17.02,Default,Sakurai,0000,0000,0000,,He was deeply involved in the underworld.
+Dialogue: 0,0:06:17.02,0:06:18.89,Default,Takao,0000,0000,0000,,A member of organized crime?
+Dialogue: 0,0:06:18.89,0:06:22.15,Default,Sakurai,0000,0000,0000,,Well, I'd call him more of a {\i1}partial{\i0} member.
+Dialogue: 0,0:06:22.56,0:06:28.29,Default,Sakurai,0000,0000,0000,,He has convictions for assault, extortion, \Nand violations of the Stimulants Control Act.
+Dialogue: 0,0:06:28.29,0:06:29.79,Default,Yu,0000,0000,0000,,Stimulants?
+Dialogue: 0,0:06:30.21,0:06:36.20,Default,Sakurai,0000,0000,0000,,He was a stimulants dealer. \NHis financial situation was quite dire.
+Dialogue: 0,0:06:36.79,0:06:42.55,Default,Sakurai,0000,0000,0000,,But we discovered that he'd received \Na deposit of two million yen last month.
+Dialogue: 0,0:06:42.55,0:06:43.93,Default,Yu,0000,0000,0000,,Two million?
+Dialogue: 0,0:06:43.93,0:06:45.09,Default,Takao,0000,0000,0000,,What was the money for?
+Dialogue: 0,0:06:45.09,0:06:46.68,Default,Sakurai,0000,0000,0000,,We don't know.
+Dialogue: 0,0:06:46.68,0:06:52.98,Default,Sakurai,0000,0000,0000,,HQ believes the money was obtained \Nthrough blackmail and is investigating.
+Dialogue: 0,0:06:53.64,0:06:55.47,Default,Takao,0000,0000,0000,,Blackmail, huh?
+Dialogue: 0,0:06:56.08,0:06:59.99,Default,Takao,0000,0000,0000,,Come to think of it, \Nthe police launched this investigation
+Dialogue: 0,0:06:59.99,0:07:02.97,Default,Takao,0000,0000,0000,,because of an internal whistleblower, right?
+Dialogue: 0,0:07:02.97,0:07:04.70,Default,Takao,0000,0000,0000,,Who was the whistleblower?
+Dialogue: 0,0:07:04.70,0:07:07.36,Default,Sakurai,0000,0000,0000,,We don't actually know.
+Dialogue: 0,0:07:07.36,0:07:10.78,Default,Sakurai,0000,0000,0000,,Tanashi Police Station \Nreceived an anonymous tip.
+Dialogue: 0,0:07:10.78,0:07:12.83,Default,Takao,0000,0000,0000,,An anonymous whistleblower, huh?
+Dialogue: 0,0:07:13.52,0:07:17.67,Default,Takao,0000,0000,0000,,Is it possible for me to see the video \Nof the moment Kuwata Daiki was found?
+Dialogue: 0,0:07:17.67,0:07:20.31,Default,Sakurai,0000,0000,0000,,No, that's really not possible.
+Dialogue: 0,0:07:20.31,0:07:21.46,Default,Takao,0000,0000,0000,,What the heck? So stingy.
+Dialogue: 0,0:07:22.71,0:07:24.62,Default,Sakurai,0000,0000,0000,,Although...
+Dialogue: 0,0:07:24.62,0:07:29.60,Default,Sakurai,0000,0000,0000,,Since the video was recorded by\N one of Kuwata Ryuichiro's servants,
+Dialogue: 0,0:07:30.14,0:07:33.29,Default,Sakurai,0000,0000,0000,,I'm sure he'd let you see it if you ask him.
+Dialogue: 0,0:07:33.29,0:07:37.23,Default,Takao,0000,0000,0000,,Oh, I see. I just need\Nto ask Kuwata Ryuichiro.
+Dialogue: 0,0:07:38.44,0:07:40.77,Default,Takao,0000,0000,0000,,Sorry, my bad. Well, don't worry about it.
+Dialogue: 0,0:07:40.77,0:07:42.38,Default,Yu,0000,0000,0000,,Of course I will.
+Dialogue: 0,0:07:42.38,0:07:46.20,Default,Takao,0000,0000,0000,,Okay! I'd like to talk to Kuwata Seiji, too.
+Dialogue: 0,0:07:42.40,0:07:45.64,Top,Yu,0000,0000,0000,,Man, I don't think this is going to come out.
+Dialogue: 0,0:07:47.41,0:07:51.74,Default,Sakurai,0000,0000,0000,,You'd better hurry\Nif you want to talk to him.
+Dialogue: 0,0:07:51.74,0:07:53.33,Default,Takao,0000,0000,0000,,Why's that?
+Dialogue: 0,0:07:53.33,0:07:55.67,Default,Sakurai,0000,0000,0000,,From here on out, I'm just talking to myself.
+Dialogue: 0,0:07:57.96,0:08:02.25,Default,Sakurai,0000,0000,0000,,An arrest warrant for Kuwata Seiji \Nwill be issued in the next few days.
+Dialogue: 0,0:08:02.25,0:08:03.47,Default,Takao/Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:03.47,0:08:07.62,Default,Sakurai,0000,0000,0000,,After that, any regular citizens won't \Nget the opportunity to talk to him.
+Dialogue: 0,0:08:08.03,0:08:11.80,Default,Yu,0000,0000,0000,,He's going to be arrested \Nwithout definitive evidence?
+Dialogue: 0,0:08:11.80,0:08:17.01,Default,Sakurai,0000,0000,0000,,They're arresting him {\i1}because{\i0} of that lack of\N evidence, so he can be interrogated longer.
+Dialogue: 0,0:08:17.01,0:08:18.89,Default,Yu,0000,0000,0000,,That's so overbearing.
+Dialogue: 0,0:08:19.27,0:08:23.22,Default,Yu,0000,0000,0000,,I mean, even if Kuwata-senpai \N{\i1}did{\i0} drown his own brother,
+Dialogue: 0,0:08:23.22,0:08:26.40,Default,Yu,0000,0000,0000,,why drag the body up \Nto the second-floor study?
+Dialogue: 0,0:08:26.81,0:08:30.33,Default,Sakurai,0000,0000,0000,,Unless the solution to this \Nlocked-room mystery finds otherwise,
+Dialogue: 0,0:08:30.33,0:08:34.37,Default,Sakurai,0000,0000,0000,,Kuwata Seiji is the only person \Nwith a key who could have done it.
+Dialogue: 0,0:08:35.84,0:08:39.29,Default,Takao,0000,0000,0000,,Kotori, have you been able \Nto reach Kuwata Seiji?
+Dialogue: 0,0:08:39.29,0:08:44.28,Default,Yu,0000,0000,0000,,I've been trying, but he hasn't answered \Nany of my phone calls or text messages.
+Dialogue: 0,0:08:47.26,0:08:49.95,Default,Sakurai,0000,0000,0000,,Dr. Ameku. Dr. Takanashi.
+Dialogue: 0,0:08:50.70,0:08:53.44,Default,Sakurai,0000,0000,0000,,There's one more thing \NI'd like to say to myself out loud.
+Dialogue: 0,0:08:54.68,0:08:58.10,Default,Text,0000,0000,0000,,{\fad(0,200)\an8\pos(538,15)\bord1\xshad-1.5\yshad1.5\fnArial\b1\fs18\c&H36291C&\3c&H2D1D12&\4c&H2D1D12&}Metropolitan P{\c&H433526&\4c&H3E2F25&}olice
+Dialogue: 0,0:08:54.68,0:08:58.27,Default,Text,0000,0000,0000,,{\fad(0,200)\an8\pos(108,15)\bord1\xshad-1.5\yshad1.5\fnArial\b1\fs18\3c&H35281E&\c&H4D3F2F&\4c&H3E2F25&}Tanashi {\c&H36291C&\3c&H2D1D12&\4c&H2D1D12&}Police Station
+Dialogue: 0,0:08:58.27,0:08:59.18,Default,Text,0000,0000,0000,,{\fad(200,0)\an8\pos(538,15)\bord1\xshad-1.5\yshad1.5\fnArial\b1\fs18\c&H36291C&\3c&H2D1D12&\4c&H2D1D12&}Metropolitan P{\c&H433526&\4c&H3E2F25&}olice
+Dialogue: 0,0:08:58.48,0:08:59.18,Default,Text,0000,0000,0000,,{\fad(200,0)\an8\pos(108,15)\bord1\xshad-1.5\yshad1.5\fnArial\b1\fs18\3c&H35281E&\c&H4D3F2F&\4c&H3E2F25&}Tanashi {\c&H36291C&\3c&H2D1D12&\4c&H2D1D12&}Police Station
+Dialogue: 0,0:09:04.62,0:09:08.19,Default,Takao,0000,0000,0000,,It's already 10.\N Do you think it's still going on?
+Dialogue: 0,0:09:08.57,0:09:12.78,Default,Yu,0000,0000,0000,,He's likely being questioned \Nlate into the night every day.
+Dialogue: 0,0:09:12.78,0:09:18.08,Default,Takao,0000,0000,0000,,Well, since this is the only way to see him before\Nhe's arrested, all we can do is wait.
+Dialogue: 0,0:09:19.77,0:09:23.24,Default,Yu,0000,0000,0000,,If Kuwata-senpai gets arrested...
+Dialogue: 0,0:09:24.21,0:09:25.98,Default,Yu,0000,0000,0000,,it'll be over, won't it?
+Dialogue: 0,0:09:25.98,0:09:27.23,Default,Takao,0000,0000,0000,,"Over"?
+Dialogue: 0,0:09:27.84,0:09:33.59,Default,Yu,0000,0000,0000,,I won't get to stick my nose into \Nvarious cases with you like this anymore.
+Dialogue: 0,0:09:33.59,0:09:36.27,Default,Takao,0000,0000,0000,,Huh? What are you talking about?
+Dialogue: 0,0:09:36.27,0:09:41.29,Default,Takao,0000,0000,0000,,If we prove Kuwata Seiji's innocence, \Nyou'll stay in Investigative Pathology.
+Dialogue: 0,0:09:42.27,0:09:47.22,Default,Yu,0000,0000,0000,,I'd also like to stay and continue \Nto learn from you, Dr. Takao.
+Dialogue: 0,0:09:48.37,0:09:51.24,Default,Yu,0000,0000,0000,,But there's no way we can \Nsolve this case in just a few—
+Dialogue: 0,0:09:53.36,0:09:55.37,Default,Yu,0000,0000,0000,,Wh-What was that for?
+Dialogue: 0,0:09:55.37,0:09:57.13,Default,Takao,0000,0000,0000,,You're saying stupid stuff.
+Dialogue: 0,0:09:57.13,0:09:59.75,Default,Takao,0000,0000,0000,,Don't you believe in me?
+Dialogue: 0,0:09:59.75,0:10:02.00,Default,Yu,0000,0000,0000,,I do. One hundred...
+Dialogue: 0,0:10:02.00,0:10:04.88,Default,Yu,0000,0000,0000,,No, {\i1}two{\i0} hundred percent. \NI really do believe in you.
+Dialogue: 0,0:10:04.88,0:10:08.41,Default,Takao,0000,0000,0000,,Then stop saying stupid stuff and keep watch.
+Dialogue: 0,0:10:10.65,0:10:12.11,Default,Yu,0000,0000,0000,,Sorry.
+Dialogue: 0,0:10:19.55,0:10:22.53,Default,Yu,0000,0000,0000,,Do you think the police want to question us?
+Dialogue: 0,0:10:22.53,0:10:23.69,Default,Takao,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:24.09,0:10:26.19,Default,Yu,0000,0000,0000,,Should we leave for a little bit?
+Dialogue: 0,0:10:29.86,0:10:31.07,Default,Takao,0000,0000,0000,,Okay.
+Dialogue: 0,0:10:31.07,0:10:31.99,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:37.66,0:10:40.05,Default,Yu,0000,0000,0000,,W-W-Wait, uh, what are you doing, Dr. Takao?!
+Dialogue: 0,0:10:40.05,0:10:42.29,Default,Takao,0000,0000,0000,,Just hurry up and embrace me.
+Dialogue: 0,0:10:42.29,0:10:43.58,Default,Yu,0000,0000,0000,,Huh? I don't want to!
+Dialogue: 0,0:10:43.58,0:10:47.42,Default,Takao,0000,0000,0000,,What do you mean you don't "want" to?\N I'm not doing this because I {\i1}want{\i0} to.
+Dialogue: 0,0:10:47.42,0:10:48.68,Default,Yu,0000,0000,0000,,Wait, D-Dr. Takao?
+Dialogue: 0,0:10:48.68,0:10:50.92,Default,Takao,0000,0000,0000,,Shut up and get to it.
+Dialogue: 0,0:11:08.99,0:11:10.65,Default,Takao,0000,0000,0000,,Yeah, just like this.
+Dialogue: 0,0:11:11.25,0:11:13.90,Default,Takao,0000,0000,0000,,Got it? Don't move.
+Dialogue: 0,0:11:29.23,0:11:31.41,Default,Takao,0000,0000,0000,,Good. We're in the clear.
+Dialogue: 0,0:11:33.23,0:11:35.68,Default,Yu,0000,0000,0000,,Wh-What the heck was that just now?
+Dialogue: 0,0:11:35.68,0:11:39.02,Default,Takao,0000,0000,0000,,Hm? Doesn't it happen a lot in movies?
+Dialogue: 0,0:11:39.02,0:11:42.99,Default,Takao,0000,0000,0000,,Acting out a romantic scene so\Npeople don't find out you're on a stakeout.
+Dialogue: 0,0:11:42.99,0:11:44.47,Default,Yu,0000,0000,0000,,That's no reason to suddenly...
+Dialogue: 0,0:11:44.47,0:11:46.07,Default,Takao,0000,0000,0000,,What else could we have done?
+Dialogue: 0,0:11:46.07,0:11:50.05,Default,Takao,0000,0000,0000,,I didn't exactly want to hug \Na scruffy schlub like you, either.
+Dialogue: 0,0:11:50.31,0:11:52.42,Default,Yu,0000,0000,0000,,Sorry for being "scruffy," I guess.
+Dialogue: 0,0:11:52.42,0:11:57.35,Default,Takao,0000,0000,0000,,Well, you got a win in the end. \NWeren't you happy I hugged you?
+Dialogue: 0,0:11:57.35,0:12:02.17,Default,Yu,0000,0000,0000,,Nope. I was more scared than happy. \NI had no idea what you were gonna do.
+Dialogue: 0,0:12:02.17,0:12:03.74,Default,Takao,0000,0000,0000,,What are you saying?
+Dialogue: 0,0:12:03.74,0:12:07.41,Default,Takao,0000,0000,0000,,A man should be happy\Nwhen a woman embraces him.
+Dialogue: 0,0:12:07.41,0:12:11.52,Default,Yu,0000,0000,0000,,Depends on the woman. \NIt's not as simple as that.
+Dialogue: 0,0:12:11.52,0:12:13.11,Default,Takao,0000,0000,0000,,What the heck is wrong with you?
+Dialogue: 0,0:12:13.11,0:12:15.75,Default,Takao,0000,0000,0000,,You were embraced by a lady like me,
+Dialogue: 0,0:12:15.75,0:12:19.42,Default,Takao,0000,0000,0000,,and as a man, you weren't \Nhappy or excited {\i1}at all{\i0}?!
+Dialogue: 0,0:12:19.42,0:12:20.80,Default,Yu,0000,0000,0000,,Dr. Takao, over there.
+Dialogue: 0,0:12:20.80,0:12:23.41,Default,Takao,0000,0000,0000,,You really think I'll let you\N change the subject?
+Dialogue: 0,0:12:23.41,0:12:25.18,Default,Yu,0000,0000,0000,,I'm not trying to.
+Dialogue: 0,0:12:25.18,0:12:26.64,Default,Yu,0000,0000,0000,,It's Kuwata-senpai.
+Dialogue: 0,0:12:27.44,0:12:29.16,Default,Yu,0000,0000,0000,,He came out of the station.
+Dialogue: 0,0:12:40.27,0:12:42.35,Default,Takao,0000,0000,0000,,You must be Kuwata Seiji.
+Dialogue: 0,0:12:42.35,0:12:43.53,Default,Seiji,0000,0000,0000,,Yes?
+Dialogue: 0,0:12:45.72,0:12:48.08,Default,Yu,0000,0000,0000,,It's been a while, Kuwata-senpai.
+Dialogue: 0,0:12:49.51,0:12:50.95,Default,Seiji,0000,0000,0000,,Takanashi?
+Dialogue: 0,0:12:54.30,0:12:56.05,Default,Seiji,0000,0000,0000,,Well, come on up.
+Dialogue: 0,0:12:56.72,0:12:58.88,Default,Seiji,0000,0000,0000,,Sorry about the mess.
+Dialogue: 0,0:12:58.88,0:13:01.26,Default,Takao,0000,0000,0000,,It really is a mess in here.
+Dialogue: 0,0:13:01.26,0:13:05.04,Default,Seiji,0000,0000,0000,,The press and the police have \Nbeen questioning me nonstop.
+Dialogue: 0,0:13:05.04,0:13:08.05,Default,Yu,0000,0000,0000,,Dr. Takao, your house is just as messy—
+Dialogue: 0,0:13:08.64,0:13:11.48,Top,Yu,0000,0000,0000,,R-Right in the same place as last time.
+Dialogue: 0,0:13:09.39,0:13:11.48,Default,Takao,0000,0000,0000,,I've told you {\i1}multiple{\i0} times.
+Dialogue: 0,0:13:11.48,0:13:15.68,Default,Takao,0000,0000,0000,,That's not mess.\NEverything's in its proper place.
+Dialogue: 0,0:13:15.68,0:13:17.62,Default,Takao,0000,0000,0000,,This is why you're a birdbrain!
+Dialogue: 0,0:13:17.62,0:13:19.84,Default,Yu,0000,0000,0000,,Calling me a birdbrain again?
+Dialogue: 0,0:13:19.84,0:13:22.65,Default,Seiji,0000,0000,0000,,So what did you want to talk about?
+Dialogue: 0,0:13:22.65,0:13:25.94,Default,Seiji,0000,0000,0000,,You even went out of your way \Nto wait for me at the police station.
+Dialogue: 0,0:13:25.94,0:13:28.87,Default,Takao,0000,0000,0000,,We obviously want to talk to you \Nabout your brother's death.
+Dialogue: 0,0:13:29.28,0:13:34.41,Default,Seiji,0000,0000,0000,,I'm already annoyed about being dragged \Ninto something I have no idea about.
+Dialogue: 0,0:13:34.41,0:13:37.00,Default,Seiji,0000,0000,0000,,Don't stick your noses in for kicks.
+Dialogue: 0,0:13:37.00,0:13:39.76,Default,Takao,0000,0000,0000,,I'll uncover the truth.
+Dialogue: 0,0:13:40.75,0:13:45.08,Default,Takao,0000,0000,0000,,A genius like me can uncover \Nthe truth of any case,
+Dialogue: 0,0:13:45.08,0:13:48.09,Default,Takao,0000,0000,0000,,as long as I have all the information I need.
+Dialogue: 0,0:13:48.82,0:13:52.36,Default,Seiji,0000,0000,0000,,Hey, Takanashi. Who in the world is this?
+Dialogue: 0,0:13:52.36,0:13:53.75,Default,Yu,0000,0000,0000,,I know she's weird—
+Dialogue: 0,0:13:54.59,0:14:01.24,Default,Yu,0000,0000,0000,,She's a tad eccentric, but Dr. Takao has\N solved all sorts of difficult cases before.
+Dialogue: 0,0:14:01.24,0:14:05.22,Default,Yu,0000,0000,0000,,I'm sure she can help. \NWill you please tell us your story?
+Dialogue: 0,0:14:08.03,0:14:10.12,Default,Seiji,0000,0000,0000,,Well, since you're going that far...
+Dialogue: 0,0:14:11.50,0:14:16.33,Default,Takao,0000,0000,0000,,First, tell me what happened when \NKuwata Daiki came to the party hall.
+Dialogue: 0,0:14:17.68,0:14:23.50,Default,Seiji,0000,0000,0000,,My brother was fighting with my father, \Nso I ran over to reprimand him.
+Dialogue: 0,0:14:23.50,0:14:24.59,Default,Takao,0000,0000,0000,,And then?
+Dialogue: 0,0:14:25.27,0:14:31.03,Default,Seiji,0000,0000,0000,,My brother suddenly turned to me, \Ngrabbed my jacket with both hands,
+Dialogue: 0,0:14:33.27,0:14:36.12,Default,Seiji,0000,0000,0000,,then hit me in the head \Nas hard as he could.
+Dialogue: 0,0:14:36.12,0:14:41.60,Default,Takao,0000,0000,0000,,I heard you were bleeding pretty bad, \Nbut you didn't go to the hospital that day.
+Dialogue: 0,0:14:44.22,0:14:46.64,Default,Seiji,0000,0000,0000,,The bleeding stopped right away,
+Dialogue: 0,0:14:46.64,0:14:49.82,Default,Seiji,0000,0000,0000,,so I didn't think there was \Na need to go to the hospital.
+Dialogue: 0,0:14:49.82,0:14:55.65,Default,Seiji,0000,0000,0000,,That's why I parked up\Na short way away and sat there.
+Dialogue: 0,0:14:57.02,0:15:00.86,Default,Yu,0000,0000,0000,,Kuwata-senpai, please tell us the truth.
+Dialogue: 0,0:15:00.86,0:15:02.06,Default,Seiji,0000,0000,0000,,That {\i1}is{\i0} the truth.
+Dialogue: 0,0:15:02.06,0:15:05.17,Default,Seiji,0000,0000,0000,,I really was alone in my car.
+Dialogue: 0,0:15:05.55,0:15:07.05,Default,Takao,0000,0000,0000,,A woman.
+Dialogue: 0,0:15:07.05,0:15:08.30,Default,Seiji,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:08.30,0:15:10.19,Default,Takao,0000,0000,0000,,It's a woman, isn't it?
+Dialogue: 0,0:15:10.95,0:15:12.01,Default,Seiji,0000,0000,0000,,What are you saying?
+Dialogue: 0,0:15:12.01,0:15:15.77,Default,Takao,0000,0000,0000,,You met up with a woman \Nafter leaving the party.
+Dialogue: 0,0:15:16.29,0:15:19.73,Default,Takao,0000,0000,0000,,You went to her house. Am I right?
+Dialogue: 0,0:15:19.73,0:15:24.91,Default,Seiji,0000,0000,0000,,No. I really just stayed in my car.\NDon't make such wild accusations.
+Dialogue: 0,0:15:24.91,0:15:26.20,Default,Takao,0000,0000,0000,,Seguchi Yuko.
+Dialogue: 0,0:15:26.20,0:15:27.24,Default,Seiji,0000,0000,0000,,What?
+Dialogue: 0,0:15:27.95,0:15:29.01,Default,Yu,0000,0000,0000,,Hm?
+Dialogue: 0,0:15:29.88,0:15:32.45,Default,Yu,0000,0000,0000,,You mean Seguchi-san?
+Dialogue: 0,0:15:32.45,0:15:36.62,Default,Takao,0000,0000,0000,,Yeah, this man went to \Nsee that plastic surgeon.
+Dialogue: 0,0:15:36.62,0:15:40.73,Default,Seiji,0000,0000,0000,,No, you're wrong. What's your basis for that?\N Don't make stuff up.
+Dialogue: 0,0:15:41.25,0:15:42.50,Default,Takao,0000,0000,0000,,My basis?
+Dialogue: 0,0:15:42.50,0:15:45.87,Default,Takao,0000,0000,0000,,The scar on your forehead.
+Dialogue: 0,0:15:48.02,0:15:50.68,Default,Takao,0000,0000,0000,,Kotori, you can tell as a former surgeon.
+Dialogue: 0,0:15:52.42,0:15:55.32,Default,Yu,0000,0000,0000,,Sorry to be a bother, but could you show me?
+Dialogue: 0,0:15:58.33,0:16:01.96,Default,Yu,0000,0000,0000,,This is w-plasty.
+Dialogue: 0,0:16:01.96,0:16:06.19,Default,Takao,0000,0000,0000,,Yeah. The wound was stitched up \Nusing a very advanced technique.
+Dialogue: 0,0:16:06.19,0:16:13.73,Default,Takao,0000,0000,0000,,But on your medical notes, Seguchi Yuko wrote\Nthe wound wasn't bad enough to need stitches.
+Dialogue: 0,0:16:13.73,0:16:15.11,Default,Seiji,0000,0000,0000,,That's...
+Dialogue: 0,0:16:15.11,0:16:19.57,Default,Yu,0000,0000,0000,,In other words, on that day, \Nafter Kuwata-senpai left the party,
+Dialogue: 0,0:16:19.57,0:16:23.73,Default,Yu,0000,0000,0000,,he went to Dr. Seguchi's home\Nand had her take a look at his wound?
+Dialogue: 0,0:16:24.20,0:16:26.97,Default,Yu,0000,0000,0000,,But why would he try to hide that?
+Dialogue: 0,0:16:26.97,0:16:28.93,Default,Takao,0000,0000,0000,,You're so dense.
+Dialogue: 0,0:16:28.93,0:16:32.63,Default,Takao,0000,0000,0000,,Put simply, this guy's having \Nan affair with Seguchi Yuko.
+Dialogue: 0,0:16:32.63,0:16:33.46,Default,Yu,0000,0000,0000,,What?!
+Dialogue: 0,0:16:33.46,0:16:36.17,Default,Takao,0000,0000,0000,,But that woman's terrible, too.
+Dialogue: 0,0:16:36.17,0:16:39.69,Default,Takao,0000,0000,0000,,She'd rather keep their affair a secret\Nthan give her lover an alibi.
+Dialogue: 0,0:16:39.69,0:16:40.69,Default,Seiji,0000,0000,0000,,That's not true!
+Dialogue: 0,0:16:40.69,0:16:47.00,Default,Seiji,0000,0000,0000,,Yuko-san said we should tell the police \Neven if it meant revealing our affair.
+Dialogue: 0,0:16:47.00,0:16:49.07,Default,Seiji,0000,0000,0000,,{\i1}I{\i0} was the one who stopped her.
+Dialogue: 0,0:16:49.76,0:16:52.36,Default,Takao,0000,0000,0000,,You're going to be arrested at this rate.
+Dialogue: 0,0:16:52.36,0:16:53.56,Default,Seiji,0000,0000,0000,,Arrested?
+Dialogue: 0,0:16:53.56,0:16:57.91,Default,Takao,0000,0000,0000,,Yeah, that's right. I got that info\Nfrom the police, so I'm sure of it.
+Dialogue: 0,0:16:57.91,0:16:59.49,Default,Seiji,0000,0000,0000,,No way.
+Dialogue: 0,0:16:59.49,0:17:01.33,Default,Seiji,0000,0000,0000,,I didn't kill my brother!
+Dialogue: 0,0:17:01.33,0:17:05.55,Default,Takao,0000,0000,0000,,Then, you should get Seguchi Yuko\N to confirm your alibi.
+Dialogue: 0,0:17:05.55,0:17:08.89,Default,Takao,0000,0000,0000,,Just be careful and make sure \Nher husband doesn't find out.
+Dialogue: 0,0:17:09.63,0:17:11.01,Default,Seiji,0000,0000,0000,,How?
+Dialogue: 0,0:17:11.73,0:17:13.18,Default,Takao,0000,0000,0000,,Hm, let's see...
+Dialogue: 0,0:17:13.49,0:17:16.51,Default,Takao,0000,0000,0000,,Is it possible to call Seguchi Yuko here?
+Dialogue: 0,0:17:26.41,0:17:28.28,Default,Sakurai,0000,0000,0000,,I see.
+Dialogue: 0,0:17:29.11,0:17:32.49,Default,Sakurai,0000,0000,0000,,That account probably won't be enough.
+Dialogue: 0,0:17:33.70,0:17:36.24,Default,Sakurai,0000,0000,0000,,Kuwata Seiji will still be arrested.
+Dialogue: 0,0:17:36.24,0:17:41.36,Default,Takao,0000,0000,0000,,Why? These two were making out \Nwhen the incident happened!
+Dialogue: 0,0:17:41.36,0:17:43.25,Default,Takao,0000,0000,0000,,That's a reasonable alibi!
+Dialogue: 0,0:17:43.25,0:17:45.04,Default,Yu,0000,0000,0000,,Making out, she says.
+Dialogue: 0,0:17:45.04,0:17:50.84,Default,Sakurai,0000,0000,0000,,Since they're lovers, Dr. Seguchi is \Nno longer an uninvolved third party.
+Dialogue: 0,0:17:50.84,0:17:54.23,Default,Sakurai,0000,0000,0000,,She would be considered \Nsomeone close to the suspect.
+Dialogue: 0,0:17:54.64,0:18:02.65,Default,Sakurai,0000,0000,0000,,HQ will just think Dr. Seiji asked his lover,\N Dr. Seguchi, to make up an alibi for him.
+Dialogue: 0,0:18:02.65,0:18:03.93,Default,Yuko,0000,0000,0000,,No way.
+Dialogue: 0,0:18:04.37,0:18:07.71,Default,Yuko,0000,0000,0000,,Seiji-san was definitely at my house.
+Dialogue: 0,0:18:07.71,0:18:09.42,Default,Yuko,0000,0000,0000,,I'm not lying!
+Dialogue: 0,0:18:11.06,0:18:14.64,Default,Sakurai,0000,0000,0000,,I wish there was some way to get \Nthird-party confirmation of that.
+Dialogue: 0,0:18:15.02,0:18:20.77,Default,Sakurai,0000,0000,0000,,Either way, as of right now, Dr. Seiji is \Nthe only one capable of committing the crime.
+Dialogue: 0,0:18:21.20,0:18:24.73,Default,Yuko,0000,0000,0000,,I can't believe he's going to \Nbe arrested because of that.
+Dialogue: 0,0:18:26.77,0:18:29.58,Default,Yu,0000,0000,0000,,In the end, we have to solve \Nthe locked-room mystery,
+Dialogue: 0,0:18:29.58,0:18:34.25,Default,Yu,0000,0000,0000,,and make it possible for someone other \Nthan Kuwata-senpai to be the culprit.
+Dialogue: 0,0:18:36.93,0:18:39.94,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fscy180\bord0\shad0\fs18\b1\blur0.3\c&H000103&\pos(174.86,42.29)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:18:39.93,0:18:44.31,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H35302F&}16th March (Sunday)
+Dialogue: 0,0:18:46.81,0:18:48.19,Italics,Clerk,0000,0000,0000,,It's locked.
+Dialogue: 0,0:18:48.19,0:18:51.15,Italics,Kojiro,0000,0000,0000,,Damn it. Brother, hurry up!
+Dialogue: 0,0:18:51.15,0:18:53.32,Italics,Kojiro,0000,0000,0000,,It's locked and won't open.
+Dialogue: 0,0:18:56.29,0:18:57.57,Italics,Ryuichiro,0000,0000,0000,,Duh... Daiki.
+Dialogue: 0,0:19:00.75,0:19:01.73,Default,Takao,0000,0000,0000,,Stop there, Kotori.
+Dialogue: 0,0:19:01.73,0:19:02.95,Default,Yu,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:19:03.26,0:19:05.04,Default,Takao,0000,0000,0000,,Were you the one who vomited?
+Dialogue: 0,0:19:06.37,0:19:12.49,Default,Ryuichiro,0000,0000,0000,,I wasn't feeling too good that day \Nafter Daiki showed up.
+Dialogue: 0,0:19:12.49,0:19:17.24,Default,Ryuichiro,0000,0000,0000,,I felt a wave of nausea and dizziness \Nas I was going up the stairs,
+Dialogue: 0,0:19:17.24,0:19:18.78,Default,Ryuichiro,0000,0000,0000,,and once the door was open...
+Dialogue: 0,0:19:18.78,0:19:21.44,Default,Takao,0000,0000,0000,,You vomited.
+Dialogue: 0,0:19:21.44,0:19:25.99,Default,Takao,0000,0000,0000,,There was no one else in the room \Nand the windows were all shut.
+Dialogue: 0,0:19:26.85,0:19:28.81,Default,Takao,0000,0000,0000,,It's definitely a locked-room case.
+Dialogue: 0,0:19:29.46,0:19:30.46,Default,Takao,0000,0000,0000,,Continue.
+Dialogue: 0,0:19:30.46,0:19:31.47,Default,Yu,0000,0000,0000,,Right.
+Dialogue: 0,0:19:32.97,0:19:36.10,Default,Takao,0000,0000,0000,,If Kuwata Seiji isn't the culprit,
+Dialogue: 0,0:19:36.10,0:19:37.60,Top Italics,Kojiro,0000,0000,0000,,He's in cardiac arrest.
+Dialogue: 0,0:19:36.73,0:19:39.95,Default,Takao,0000,0000,0000,,there's a chance Kuwata Daiki \Nlocked the room from inside.
+Dialogue: 0,0:19:37.60,0:19:38.60,Top Italics,Ryuichiro,0000,0000,0000,,What?
+Dialogue: 0,0:19:38.60,0:19:39.95,Top Italics,Kojiro,0000,0000,0000,,We need to resuscitate him.
+Dialogue: 0,0:19:39.95,0:19:41.45,Top Italics,Kojiro,0000,0000,0000,,Call for an ambulance.
+Dialogue: 0,0:19:41.45,0:19:43.91,Top Italics,Kojiro,0000,0000,0000,,One, two, three, four—
+Dialogue: 0,0:19:42.03,0:19:42.95,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:46.40,0:19:47.74,Default,Yu,0000,0000,0000,,I'll rewind a bit.
+Dialogue: 0,0:19:52.50,0:19:54.09,Italics,Ryuichiro,0000,0000,0000,,Duh... Daiki.
+Dialogue: 0,0:20:02.80,0:20:04.72,Italics,Kojiro,0000,0000,0000,,He's in cardiac arrest.
+Dialogue: 0,0:20:04.72,0:20:05.41,Italics,Ryuichiro,0000,0000,0000,,What?
+Dialogue: 0,0:20:05.41,0:20:06.90,Italics,Kojiro,0000,0000,0000,,We need to resuscitate him.
+Dialogue: 0,0:20:06.90,0:20:08.13,Italics,Kojiro,0000,0000,0000,,Call for an ambulance.
+Dialogue: 0,0:20:08.13,0:20:09.38,Italics,Clerk A,0000,0000,0000,,Y-Yes, sir.
+Dialogue: 0,0:20:10.76,0:20:13.12,Italics,Kojiro,0000,0000,0000,,One, two, three, four—
+Dialogue: 0,0:20:15.50,0:20:17.39,Default,Yu,0000,0000,0000,,That's weird.
+Dialogue: 0,0:20:17.39,0:20:18.42,Default,Ryuichiro,0000,0000,0000,,What is it?
+Dialogue: 0,0:20:18.42,0:20:22.67,Default,Yu,0000,0000,0000,,But why? You'd normally never...
+Dialogue: 0,0:20:23.79,0:20:25.41,Default,Takao,0000,0000,0000,,You noticed, too?
+Dialogue: 0,0:20:25.41,0:20:27.25,Default,Ryuichiro,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:20:27.25,0:20:31.11,Default,Ryuichiro,0000,0000,0000,,The police watched this video \Nand didn't find anything suspicious.
+Dialogue: 0,0:20:31.11,0:20:34.17,Default,Yu,0000,0000,0000,,No, there's definitely \Nsomething suspicious about it.
+Dialogue: 0,0:20:34.78,0:20:37.93,Default,Yu,0000,0000,0000,,I just don't know what \Nit has to do with this case.
+Dialogue: 0,0:20:37.93,0:20:40.30,Default,Takao,0000,0000,0000,,We should just confirm in person.
+Dialogue: 0,0:20:40.30,0:20:43.59,Default,Ryuichiro,0000,0000,0000,,In person? Did you figure something out?
+Dialogue: 0,0:20:44.29,0:20:48.82,Default,Takao,0000,0000,0000,,We'll need evidence before \Nwe can explain it all with any certainty.
+Dialogue: 0,0:20:49.39,0:20:52.40,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\fs15\fay0.01\fscx90\c&H190903&\pos(417,342.5)}Kuwata\NGeneral
+Dialogue: 0,0:20:53.82,0:20:56.19,Default,Naruse,0000,0000,0000,,Why'd you call us out this late at night?
+Dialogue: 0,0:20:56.19,0:20:57.86,Default,Sakurai,0000,0000,0000,,Now, now.
+Dialogue: 0,0:20:57.86,0:21:03.66,Default,Sakurai,0000,0000,0000,,Since Dr. Ameku told us to come here, \Nshe must have a reason for it.
+Dialogue: 0,0:21:03.97,0:21:05.41,Default,Takao,0000,0000,0000,,Of course I do.
+Dialogue: 0,0:21:05.94,0:21:10.42,Default,Takao,0000,0000,0000,,In a moment, the person who holds \Nthe key to this case will appear.
+Dialogue: 0,0:21:11.25,0:21:12.42,Default,Naruse,0000,0000,0000,,The key to this case?
+Dialogue: 0,0:21:12.42,0:21:15.17,Default,Takao,0000,0000,0000,,I set a trap for them.
+Dialogue: 0,0:21:15.17,0:21:21.01,Default,Takao,0000,0000,0000,,And if my deductions prove correct, they'll\Nhave no choice but to show up tonight.
+Dialogue: 0,0:21:18.13,0:21:21.01,Default,Text,0000,0000,0000,,{\fs13\bord1\fax-0.1\fnArial\b1\blur0.3\shad0\1a&HFF&\frz7.031\3c&H4B4B4F&\pos(444,72.5)\frx352\fry12}Chairman's Office
+Dialogue: 0,0:21:21.01,0:21:25.39,Default,Naruse,0000,0000,0000,,Who in the world is it?\NAnd anyway, is there really someone—
+Dialogue: 0,0:21:31.15,0:21:32.51,Default,Takao,0000,0000,0000,,Here they come.
+Dialogue: 0,0:21:33.52,0:21:36.27,Default,Text,0000,0000,0000,,{\fs13\bord1\fax-0.1\fnArial\b1\blur0.3\shad0\1a&HFF&\frz7.031\3c&H4B4B4F&\pos(444,72.5)\frx352\fry12}Chairman's Office
+Dialogue: 0,0:21:53.62,0:21:55.29,Default,Takao,0000,0000,0000,,Don't move!
+Dialogue: 0,0:21:58.13,0:21:59.88,Default,Sakurai,0000,0000,0000,,You're...
+
+ 
